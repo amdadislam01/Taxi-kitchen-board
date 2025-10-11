@@ -117,6 +117,7 @@ Deploy the `dist/` folder to **Vercel**, **Netlify**, or any static hosting plat
 > Examples:
 >
 > * Homepage
+>   <img src="https://ik.imagekit.io/yqnbhdlo4/Img/taxi?updatedAt=1760150344985" alt="home-page" />
 > * Mobile view
 > * Key feature previews
 
