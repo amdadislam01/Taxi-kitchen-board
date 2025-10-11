@@ -6,7 +6,7 @@
 > </br>
 > **Repository:** [https://github.com/amdadislam01/Taxi-kitchen-board](https://github.com/amdadislam01/Taxi-kitchen-board)
 > </br>
-> **Live Demo:** *[Add live demo link once deployed]*
+> **Live Demo:** *[https://taxi-kitchen-board.vercel.app/]*
 
 ---
 
