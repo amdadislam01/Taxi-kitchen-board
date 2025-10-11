@@ -20,7 +20,7 @@ Taxi Kitchen Board is a **frontend-only project** built with **React.js**, **Vit
 
 * Modern, responsive UI
 * Reusable components for scalability
-* Styled with Tailwind CSS + Bootstrap
+* Styled with Tailwind CSS 
 * Icon support with React Icons
 * Built with React (Vite for fast development)
 * Fully client-side with no backend integration
@@ -32,7 +32,7 @@ Taxi Kitchen Board is a **frontend-only project** built with **React.js**, **Vit
 | Layer                  | Technology              |
 | ---------------------- | ----------------------- |
 | **Frontend Framework** | React.js (Vite)         |
-| **Styling**            | Tailwind CSS, Bootstrap |
+| **Styling**            | Tailwind CSS            |
 | **Icons**              | React Icons             |
 | **JavaScript**         | ES6+                    |
 | **Deployment**         | Vercel / Netlify        |
