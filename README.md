@@ -1,4 +1,4 @@
-# Taxi Kitchen Boar
+# Taxi Kitchen Board
 
 > **Project:** Taxi Kitchen Board (Frontend)
 > </br>
